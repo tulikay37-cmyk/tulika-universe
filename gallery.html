@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tulika Universe | Gallery</title>
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- FontAwesome CDNs for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body data-page="gallery">
+
+    <!-- Page Content -->
+    <div class="page-container">
+        <div class="section-header">
+            <span class="section-tag">Visual Cosmos</span>
+            <h2 class="section-title">PHOTO GALLERY</h2>
+            <p class="section-desc">A premium curation of our beautiful moments. Filter through categories or switch to the handwriting-captioned polaroid style.</p>
+        </div>
+
+        <!-- Filter Controls -->
+        <div class="gallery-filters">
+            <button class="filter-btn active" data-category="all">All</button>
+            <button class="filter-btn" data-category="sweet">Sweet</button>
+            <button class="filter-btn" data-category="travel">Travel</button>
+            <button class="filter-btn" data-category="favorites">Favorites</button>
+        </div>
+
+        <div class="gallery-toggle-style">
+            <button class="gallery-toggle-btn" id="toggle-polaroid-btn">Switch to Polaroid Style</button>
+        </div>
+
+        <!-- Masonry Grid -->
+        <div class="gallery-masonry" id="gallery-grid">
+            <div class="gallery-item" data-category="sweet">
+                <img src="images/pic1.jpeg" alt="Sweet Moment">
+                <div class="gallery-item-overlay">
+                    <div class="gallery-item-title">Sweet Moments Together</div>
+                    <div class="gallery-item-tag">Sweet</div>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="favorites">
+                <img src="images/pic2.jpeg" alt="Favorite Portrait">
+                <div class="gallery-item-overlay">
+                    <div class="gallery-item-title">My Absolute Favorite Portrait</div>
+                    <div class="gallery-item-tag">Favorites</div>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="travel">
+                <img src="images/pic3.jpeg" alt="Goa Sunset">
+                <div class="gallery-item-overlay">
+                    <div class="gallery-item-title">Dreamy Goa Sunset Strolls</div>
+                    <div class="gallery-item-tag">Travel</div>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="sweet">
+                <img src="images/pic4.jpeg" alt="Cute Laughs">
+                <div class="gallery-item-overlay">
+                    <div class="gallery-item-title">Cute Laughs & Inside Jokes</div>
+                    <div class="gallery-item-tag">Sweet</div>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="travel">
+                <img src="images/pic5.jpeg" alt="Paris Dream">
+                <div class="gallery-item-overlay">
+                    <div class="gallery-item-title">Thinking of Paris Cafes</div>
+                    <div class="gallery-item-tag">Travel</div>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="favorites">
+                <img src="images/pic6.jpeg" alt="Switzerland Hopes">
+                <div class="gallery-item-overlay">
+                    <div class="gallery-item-title">Switzerland Mountain Chalet Views</div>
+                    <div class="gallery-item-tag">Favorites</div>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="travel">
+                <img src="images/pic7.jpeg" alt="Bali Rice Terraces">
+                <div class="gallery-item-overlay">
+                    <div class="gallery-item-title">Exploring Ubud Greenery</div>
+                    <div class="gallery-item-tag">Travel</div>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="favorites">
+                <img src="images/pic8.jpeg" alt="Gazing at Stars">
+                <div class="gallery-item-overlay">
+                    <div class="gallery-item-title">Gazing At Stars Hand-In-Hand</div>
+                    <div class="gallery-item-tag">Favorites</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox-modal">
+        <button class="lightbox-close" id="lightbox-close">✕</button>
+        <button class="lightbox-nav-btn lightbox-prev" id="lightbox-prev">◀</button>
+        
+        <div class="lightbox-content">
+            <img class="lightbox-img" id="lightbox-image" src="" alt="Expanded Visual">
+            <div class="lightbox-caption" id="lightbox-caption-text">Caption Text</div>
+            <button class="gallery-toggle-btn" id="lightbox-play" style="margin-top: 1rem; border-color: var(--accent-pink); color: var(--accent-pink);">▶ Slideshow</button>
+        </div>
+
+        <button class="lightbox-nav-btn lightbox-next" id="lightbox-next">▶</button>
+    </div>
+
+    <!-- External CDNs -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <!-- Custom Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/pages.js"></script>
+</body>
+</html>

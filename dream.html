@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tulika Universe | Dream World</title>
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- FontAwesome CDNs for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body data-page="dream">
+
+    <!-- Page Content -->
+    <div class="page-container">
+        <div class="section-header">
+            <span class="section-tag">Wanderlust Constellations</span>
+            <h2 class="section-title">THE DREAM WORLD</h2>
+            <p class="section-desc">Our travel blueprint across the globe. Click on the glowing map pins to reveal our bucket list destinations and check off completed dreams.</p>
+        </div>
+
+        <div class="dream-world-layout">
+            <!-- Left Side: Interactive Space Map -->
+            <div class="map-canvas-container">
+                <!-- Inline SVG of Stylized Map grid -->
+                <svg class="vector-map-svg" viewBox="0 0 800 450">
+                    <defs>
+                        <radialGradient id="spaceGrad" cx="50%" cy="50%" r="50%">
+                            <stop offset="0%" stop-color="#141847"/>
+                            <stop offset="100%" stop-color="#050616"/>
+                        </radialGradient>
+                    </defs>
+                    <rect width="800" height="450" fill="url(#spaceGrad)"/>
+                    <g stroke="rgba(255,255,255,0.06)" stroke-width="1">
+                        <!-- Horizontal lines -->
+                        <line x1="0" y1="50" x2="800" y2="50"/>
+                        <line x1="0" y1="100" x2="800" y2="100"/>
+                        <line x1="0" y1="150" x2="800" y2="150"/>
+                        <line x1="0" y1="200" x2="800" y2="200"/>
+                        <line x1="0" y1="250" x2="800" y2="250"/>
+                        <line x1="0" y1="300" x2="800" y2="300"/>
+                        <line x1="0" y1="350" x2="800" y2="350"/>
+                        <line x1="0" y1="400" x2="800" y2="400"/>
+                        <!-- Vertical lines -->
+                        <line x1="100" y1="0" x2="100" y2="450"/>
+                        <line x1="200" y1="0" x2="200" y2="450"/>
+                        <line x1="300" y1="0" x2="300" y2="450"/>
+                        <line x1="400" y1="0" x2="400" y2="450"/>
+                        <line x1="500" y1="0" x2="500" y2="450"/>
+                        <line x1="600" y1="0" x2="600" y2="450"/>
+                        <line x1="700" y1="0" x2="700" y2="450"/>
+                    </g>
+                    <!-- Abstract glowing vectors representing continents -->
+                    <path d="M120 100 Q150 70 200 80 T280 150 T220 220 Z" fill="rgba(0, 210, 255, 0.05)" stroke="rgba(0, 210, 255, 0.15)" stroke-width="2"/>
+                    <path d="M420 180 Q480 150 550 160 T600 280 T500 350 Z" fill="rgba(157, 78, 221, 0.05)" stroke="rgba(157, 78, 221, 0.15)" stroke-width="2"/>
+                </svg>
+
+                <!-- Map Pins (Positional coordinates corresponding to the map grid) -->
+                <!-- Paris -->
+                <div class="map-pin" style="top: 130px; left: 180px;" data-destination="paris" title="Paris"></div>
+                <!-- Switzerland -->
+                <div class="map-pin" style="top: 155px; left: 240px;" data-destination="switzerland" title="Switzerland"></div>
+                <!-- Bali -->
+                <div class="map-pin" style="top: 320px; left: 630px;" data-destination="bali" title="Bali"></div>
+                <!-- Kashmir -->
+                <div class="map-pin" style="top: 200px; left: 480px;" data-destination="kashmir" title="Kashmir"></div>
+                <!-- Goa -->
+                <div class="map-pin" style="top: 260px; left: 450px;" data-destination="goa" title="Goa"></div>
+            </div>
+
+            <!-- Right Side: Destination Info & Bucket checklist -->
+            <div class="glass-card destination-detail-card glowing-border-gold" id="destination-detail">
+                <!-- Populated dynamically by pages.js -->
+            </div>
+        </div>
+    </div>
+
+    <!-- External CDNs -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <!-- Custom Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/pages.js"></script>
+</body>
+</html>

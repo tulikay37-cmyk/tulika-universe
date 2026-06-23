@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tulika Universe | Surprise Room</title>
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- FontAwesome CDNs for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body data-page="surprise">
+
+    <!-- Page Content -->
+    <div class="page-container">
+        <div class="section-header">
+            <span class="section-tag">Stellar Surprises</span>
+            <h2 class="section-title">THE SURPRISE ROOM</h2>
+            <p class="section-desc">Tap the cosmic gift box to trigger starry celebration sparks and reveal heartfelt compliments customized just for you.</p>
+        </div>
+
+        <div class="surprise-container">
+            <!-- Gift Box Wrapper -->
+            <div class="surprise-box-wrapper">
+                <div class="surprise-box" id="surprise-box-click">
+                    <svg viewBox="0 0 24 24"><path d="M20 6h-2.18c.11-.31.18-.65.18-1 0-1.66-1.34-3-3-3-1.62 0-2.95 1.29-3 2.9M4 6h2.18c-.11-.31-.18-.65-.18-1 0-1.66 1.34-3 3-3 1.62 0 2.95 1.29 3 2.9m-6 3.1v11a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-11H4z"/><path d="M12 2v20"/></svg>
+                </div>
+            </div>
+
+            <!-- Compliment Display Panel -->
+            <div class="glass-card compliment-card glowing-border-pink">
+                <div class="compliment-text" id="compliment-text-display">
+                    "Click the box above to unleash a starry surprise!"
+                </div>
+                <button class="surprise-action-btn" id="surprise-generate-btn">Another Sweet Message</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- External CDNs -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <!-- Custom Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/pages.js"></script>
+</body>
+</html>

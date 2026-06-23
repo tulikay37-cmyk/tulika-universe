@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tulika Universe | AI Assistant</title>
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- FontAwesome CDNs for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body data-page="ai">
+
+    <!-- Page Content -->
+    <div class="page-container">
+        <div class="section-header">
+            <span class="section-tag">Celestial Guide</span>
+            <h2 class="section-title">AI ASSISTANT</h2>
+            <p class="section-desc">Have a conversation with Aura, the keeper of Tulika's Universe. Ask about relationships, secrets, quotes, or local calendar events.</p>
+        </div>
+
+        <!-- Chat Container -->
+        <div class="glass-card ai-container glowing-border-blue">
+            <div class="ai-chat-header">
+                <div class="ai-avatar">
+                    <svg viewBox="0 0 24 24"><path d="M12 2v20M5 5h14M8 8h8M2 12h20" stroke="currentColor" stroke-linecap="round"/></svg>
+                </div>
+                <div class="ai-status-info">
+                    <h3>Aura</h3>
+                    <div class="ai-status">Universe Guide (Online)</div>
+                </div>
+            </div>
+
+            <!-- Messages Window -->
+            <div class="ai-chat-messages" id="ai-messages-container">
+                <div class="chat-message assistant">
+                    Welcome, explorer of the cosmos! I am Aura, the celestial guide created to look after Tulika's Universe. 
+                    Ask me anything about "Tulika", "Jayant", "quotes", "weather", or "secrets"!
+                </div>
+            </div>
+
+            <!-- Input Area -->
+            <div class="ai-chat-input-area">
+                <input type="text" class="ai-input-field" id="ai-chat-input" placeholder="Ask Aura a cosmic question..." autocomplete="off">
+                <button class="ai-send-btn" id="ai-chat-send" title="Send Message">
+                    <svg viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- External CDNs -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <!-- Custom Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/pages.js"></script>
+</body>
+</html>

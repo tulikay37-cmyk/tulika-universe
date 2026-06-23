@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tulika Universe | Home</title>
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- FontAwesome CDNs for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body data-page="home">
+
+    <!-- Loading Screen -->
+    <div class="loader-wrapper" id="main-loader">
+        <!-- Golden SVG Constellation Logo forming T -->
+        <svg class="loader-logo" viewBox="0 0 100 100">
+            <path d="M20 25h60M50 25v55" fill="none" stroke="#e5c060" stroke-width="5" stroke-linecap="round"/>
+            <circle cx="20" cy="25" r="4" fill="#ff5e97"/>
+            <circle cx="50" cy="25" r="4" fill="#ff5e97"/>
+            <circle cx="80" cy="25" r="4" fill="#ff5e97"/>
+            <circle cx="50" cy="80" r="4" fill="#ff5e97"/>
+            <path d="M20 25 L50 25 L80 25 L50 25 L50 80" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="1" stroke-dasharray="3"/>
+        </svg>
+        <div class="loader-text">Loading Tulika Universe...</div>
+        <div class="loader-progress-bar">
+            <div class="loader-progress-fill" id="loader-progress-fill"></div>
+        </div>
+    </div>
+
+    <!-- Main Container -->
+    <main class="hero-section">
+        <div class="hero-card glass-card glowing-border-pink">
+            <span class="hero-subtitle-top">A Special Digital Cosmos</span>
+            <h1 class="hero-title">WELCOME TO TULIKA'S UNIVERSE</h1>
+            <p class="hero-subtitle">A luxury digital galaxy created with love, dedicated to a special person. Journey through memories, letters, dreams, and private vault secrets.</p>
+            <div class="hero-cta-anim">
+                <button class="premium-cta-btn" onclick="navigateToPage('memories.html')">
+                    Enter My Universe
+                    <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <span>SCROLL</span>
+            <div class="scroll-line"></div>
+        </div>
+    </main>
+
+    <!-- External CDNs -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <!-- Custom Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/pages.js"></script>
+</body>
+</html>

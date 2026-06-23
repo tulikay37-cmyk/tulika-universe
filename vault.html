@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tulika Universe | Secret Vault</title>
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- FontAwesome CDNs for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body data-page="vault">
+
+    <!-- Page Content -->
+    <div class="page-container">
+        <div class="section-header">
+            <span class="section-tag">Restricted Atmosphere</span>
+            <h2 class="section-title">THE SECRET VAULT</h2>
+            <p class="section-desc">A password-protected private vault housing confidential memories, letters, and plans. Rotate the dial or type the passcode to decrypt.</p>
+        </div>
+
+        <!-- AUTH SCREEN (Locked) -->
+        <div class="glass-card vault-auth-container glowing-border-gold" id="vault-auth-screen">
+            <span class="section-tag" style="font-size:1.1rem; margin-bottom:1.5rem;">Vault Decryption Dial</span>
+            
+            <!-- Safe Dial Widget -->
+            <div class="vault-dial-wrapper">
+                <div class="vault-dial" id="vault-interactive-dial">
+                    <div class="vault-dial-indicator"></div>
+                    <div class="vault-dial-center"></div>
+                </div>
+            </div>
+
+            <div style="display:flex; flex-direction:column; align-items:center;">
+                <input type="password" class="vault-passcode-input" id="vault-pin" placeholder="••••••••" maxlength="8">
+                <button class="vault-unlock-btn" id="vault-unlock-trigger">Decrypt Vault</button>
+                <div class="vault-hint">Hint: Jayant's nickname for Tulika (hint: betu)</div>
+            </div>
+        </div>
+
+        <!-- VAULT CONTENT (Unlocked) -->
+        <div class="vault-unlocked-content" id="vault-unlocked-screen">
+            <!-- Tabs Menu -->
+            <div class="vault-tabs">
+                <button class="vault-tab-btn active" data-tab="gallery">Secret Gallery</button>
+                <button class="vault-tab-btn" data-tab="letters">Private Letters</button>
+                <button class="vault-tab-btn" data-tab="plans">Future Dreams</button>
+            </div>
+
+            <!-- Tab Content: Secret Gallery -->
+            <div class="vault-tab-pane active" id="vault-tab-gallery">
+                <div class="gallery-masonry" style="column-count: 3;">
+                    <div class="glass-card" style="border-radius:12px; overflow:hidden; margin-bottom:1.5rem;">
+                        <img src="images/pic2.jpeg" style="width:100%; display:block;">
+                        <div style="padding:1rem; text-align:center; font-family:var(--font-accent); font-size:1.4rem; color:var(--accent-gold);">
+                            "My favorite portrait of your smile."
+                        </div>
+                    </div>
+                    <div class="glass-card" style="border-radius:12px; overflow:hidden; margin-bottom:1.5rem;">
+                        <img src="images/pic4.jpeg" style="width:100%; display:block;">
+                        <div style="padding:1rem; text-align:center; font-family:var(--font-accent); font-size:1.4rem; color:var(--accent-gold);">
+                            "Laughing at our silly inside jokes."
+                        </div>
+                    </div>
+                    <div class="glass-card" style="border-radius:12px; overflow:hidden; margin-bottom:1.5rem;">
+                        <img src="images/pic8.jpeg" style="width:100%; display:block;">
+                        <div style="padding:1rem; text-align:center; font-family:var(--font-accent); font-size:1.4rem; color:var(--accent-gold);">
+                            "Holding hands under the starry sky."
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab Content: Private Letters -->
+            <div class="vault-tab-pane" id="vault-tab-letters">
+                <div class="glass-card" style="padding:3rem; max-width:700px; margin:0 auto; line-height:1.8; color:var(--text-main);">
+                    <h3 style="font-family:var(--font-heading); color:var(--accent-gold); font-size:1.6rem; text-align:center; margin-bottom:2rem; border-bottom:1px solid var(--glass-border); padding-bottom:1rem;">
+                        A Promise in the Stars 🌟
+                    </h3>
+                    <p style="font-family:var(--font-accent); font-size:1.8rem; margin-bottom:1.5rem;">
+                        My dearest Tulika,
+                    </p>
+                    <p style="margin-bottom:1.5rem; font-size:1rem; color:var(--text-muted);">
+                        I built this vault and this entire universe to hold the pieces of my heart that belong to you. In a busy, chaotic world, you are my serene sanctuary. No matter where we go, no matter how the galaxies shift, my love for you remains constant, steady, and unbreakable.
+                    </p>
+                    <p style="margin-bottom:1.5rem; font-size:1rem; color:var(--text-muted);">
+                        Thank you for your warmth, your understanding, and your laugh. You are my greatest inspiration.
+                    </p>
+                    <p style="text-align:right; font-family:var(--font-accent); font-size:1.8rem; color:var(--accent-pink); margin-top:2rem;">
+                        Yours, Jayant ❤️
+                    </p>
+                </div>
+            </div>
+
+            <!-- Tab Content: Future Dreams -->
+            <div class="vault-tab-pane" id="vault-tab-plans">
+                <div class="glass-card" style="padding:2.5rem; max-width:650px; margin:0 auto;">
+                    <h3 class="widget-title">Future Roadmaps</h3>
+                    <div style="display:flex; flex-direction:column; gap:1.2rem;">
+                        <div style="display:flex; align-items:center; gap:1rem;">
+                            <span style="font-size:1.5rem;">🏠</span>
+                            <div>
+                                <h4 style="color:var(--accent-gold);">Buying Our First Cozy Apartment</h4>
+                                <p style="font-size:0.85rem; color:var(--text-muted);">A place to fill with plants, lights, and books.</p>
+                            </div>
+                        </div>
+                        <div style="display:flex; align-items:center; gap:1rem;">
+                            <span style="font-size:1.5rem;">🚗</span>
+                            <div>
+                                <h4 style="color:var(--accent-gold);">Late Night Scooty & Car Drives</h4>
+                                <p style="font-size:0.85rem; color:var(--text-muted);">Cruising along empty highways talking about the universe.</p>
+                            </div>
+                        </div>
+                        <div style="display:flex; align-items:center; gap:1rem;">
+                            <span style="font-size:1.5rem;">🐶</span>
+                            <div>
+                                <h4 style="color:var(--accent-gold);">Getting a Cute Golden Retriever</h4>
+                                <p style="font-size:0.85rem; color:var(--text-muted);">Naming him after something sweet or starry.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- External CDNs -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <!-- Custom Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/pages.js"></script>
+</body>
+</html>

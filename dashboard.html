@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tulika Universe | Dashboard</title>
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- FontAwesome CDNs for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body data-page="dashboard">
+
+    <!-- Page Content -->
+    <div class="page-container">
+        <div class="section-header">
+            <span class="section-tag">Cosmic Metrics</span>
+            <h2 class="section-title">PERSONAL DASHBOARD</h2>
+            <p class="section-desc">Keep track of our special milestones, weather conditions in the heart, daily cosmic thoughts, and important upcoming events.</p>
+        </div>
+
+        <div class="dashboard-grid">
+            <!-- Together Timer Widget -->
+            <div class="glass-card dashboard-widget glowing-border-pink">
+                <h3 class="widget-title">DAYS TOGETHER</h3>
+                <div class="countdown-display">
+                    <div class="countdown-segment">
+                        <div class="countdown-val" id="together-days">00</div>
+                        <div class="countdown-label">Days</div>
+                    </div>
+                    <div class="countdown-segment">
+                        <div class="countdown-val" id="together-hours">00</div>
+                        <div class="countdown-label">Hrs</div>
+                    </div>
+                    <div class="countdown-segment">
+                        <div class="countdown-val" id="together-mins">00</div>
+                        <div class="countdown-label">Mins</div>
+                    </div>
+                </div>
+                <p style="font-size:0.75rem; text-align:center; color:var(--text-muted); margin-top:1rem;">Since November 14, 2024</p>
+            </div>
+
+            <!-- Birthday Countdown Widget -->
+            <div class="glass-card dashboard-widget glowing-border-gold">
+                <h3 class="widget-title">BIRTHDAY COUNTDOWN</h3>
+                <div class="countdown-display">
+                    <div class="countdown-segment">
+                        <div class="countdown-val" id="bday-days">00</div>
+                        <div class="countdown-label">Days</div>
+                    </div>
+                    <div class="countdown-segment">
+                        <div class="countdown-val" id="bday-hours">00</div>
+                        <div class="countdown-label">Hrs</div>
+                    </div>
+                    <div class="countdown-segment">
+                        <div class="countdown-val" id="bday-mins">00</div>
+                        <div class="countdown-label">Mins</div>
+                    </div>
+                </div>
+                <p style="font-size:0.75rem; text-align:center; color:var(--text-muted); margin-top:1rem;">Countdown to July 20th</p>
+            </div>
+
+            <!-- Weather Widget -->
+            <div class="glass-card dashboard-widget glowing-border-blue">
+                <h3 class="widget-title">HEART WEATHER</h3>
+                <div style="flex-grow:1; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; gap:0.5rem;">
+                    <div style="font-size: 3rem; filter: drop-shadow(0 0 10px var(--accent-blue-glow));">☀️</div>
+                    <div class="countdown-val" id="weather-temp">--°F</div>
+                    <div class="countdown-label" id="weather-desc" style="text-transform:none;">Loading heart weather...</div>
+                </div>
+            </div>
+
+            <!-- Daily Notes Widget -->
+            <div class="glass-card dashboard-widget glowing-border-purple" style="grid-column: span 2;">
+                <h3 class="widget-title">DAILY NOTES</h3>
+                <textarea class="notes-textarea" id="dashboard-notes" placeholder="Write down your thoughts, reminders, or secret dreams here. Content is auto-saved locally..."></textarea>
+            </div>
+
+            <!-- Heart Calendar Widget -->
+            <div class="glass-card dashboard-widget glowing-border-pink">
+                <h3 class="widget-title" id="calendar-month-year">CALENDAR</h3>
+                <div class="calendar-widget-body" id="calendar-body-render">
+                    <!-- Populated dynamically -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- External CDNs -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <!-- Custom Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/pages.js"></script>
+</body>
+</html>

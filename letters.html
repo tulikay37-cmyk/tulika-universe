@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tulika Universe | Future Letters</title>
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- FontAwesome CDNs for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body data-page="letters">
+
+    <!-- Page Content -->
+    <div class="page-container">
+        <div class="section-header">
+            <span class="section-tag">Epistolary Cosmos</span>
+            <h2 class="section-title">FUTURE LETTERS</h2>
+            <p class="section-desc">Letters sealed in time. Choose the right capsule based on your current feelings, click to break the wax seal, and let the message unfold.</p>
+        </div>
+
+        <div class="letters-grid">
+            <!-- Letter 1 -->
+            <div class="envelope-wrapper" data-letter="happy">
+                <div class="envelope">
+                    <div class="envelope-front">
+                        <div class="envelope-seal">
+                            <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                        </div>
+                        <div class="envelope-title">Open When Happy</div>
+                        <div class="envelope-subtitle">Break Seal</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Letter 2 -->
+            <div class="envelope-wrapper" data-letter="sad">
+                <div class="envelope">
+                    <div class="envelope-front">
+                        <div class="envelope-seal">
+                            <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                        </div>
+                        <div class="envelope-title">Open When Sad</div>
+                        <div class="envelope-subtitle">Break Seal</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Letter 3 -->
+            <div class="envelope-wrapper" data-letter="birthday">
+                <div class="envelope">
+                    <div class="envelope-front">
+                        <div class="envelope-seal">
+                            <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                        </div>
+                        <div class="envelope-title">Open On Birthday</div>
+                        <div class="envelope-subtitle">Break Seal</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Letter 4 -->
+            <div class="envelope-wrapper" data-letter="oneyear">
+                <div class="envelope">
+                    <div class="envelope-front">
+                        <div class="envelope-seal">
+                            <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                        </div>
+                        <div class="envelope-title">Open After One Year</div>
+                        <div class="envelope-subtitle">Break Seal</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Letter 5 -->
+            <div class="envelope-wrapper" data-letter="missme" style="grid-column: span 2; max-width: 50%; margin: 0 auto;">
+                <div class="envelope">
+                    <div class="envelope-front">
+                        <div class="envelope-seal">
+                            <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                        </div>
+                        <div class="envelope-title">Open When You Miss Me</div>
+                        <div class="envelope-subtitle">Break Seal</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Fullscreen Letter Reader Modal -->
+    <div class="letter-reader" id="letter-reader-modal">
+        <div class="letter-paper">
+            <button class="letter-close-btn" id="letter-close">✕</button>
+            <h3 class="letter-paper-title" id="letter-title">Letter Title</h3>
+            <div class="letter-paper-content" id="letter-text">Letter text will type here...</div>
+            <div class="letter-paper-footer">Forever, J. ❤️</div>
+        </div>
+    </div>
+
+    <!-- External CDNs -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <!-- Custom Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/pages.js"></script>
+</body>
+</html>

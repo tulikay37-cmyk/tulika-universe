@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tulika Universe | QR Secret</title>
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- FontAwesome CDNs for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body data-page="qr">
+
+    <!-- Page Content -->
+    <div class="page-container">
+        <div class="section-header">
+            <span class="section-tag">Decrypted Constellations</span>
+            <h2 class="section-title">QR SECRET SYSTEM</h2>
+            <p class="section-desc">Unlock hidden dimensions of this universe. Use the virtual scanner viewport or click on the secret catalog cards below to scan them.</p>
+        </div>
+
+        <div class="qr-scanner-layout">
+            <!-- Left Side: Scanner Viewport -->
+            <div class="glass-card qr-scanner-screen glowing-border-purple">
+                <span class="section-tag" style="font-size:1.1rem; margin-bottom:1.5rem;">Virtual Scanner</span>
+                <div class="scanner-viewport">
+                    <div class="scanner-laser"></div>
+                    <!-- Mock Grid matrix backdrop representing scanner feed -->
+                    <div style="color:var(--accent-purple); opacity:0.15; font-size:4rem; font-weight:bold;">[ QR ]</div>
+                </div>
+                <div class="scanner-status" id="scanner-status-text">
+                    <span>Scanner Ready. Scan a QR card.</span>
+                </div>
+            </div>
+
+            <!-- Right Side: Catalog of Printable Codes -->
+            <div class="glass-card qr-codes-catalog glowing-border-gold">
+                <h3 class="playlist-title">SECRET QR CATALOG</h3>
+
+                <!-- QR Catalog Item 1 -->
+                <div class="qr-catalog-item" data-secret-key="secret1">
+                    <!-- Standard Vector QR Icon -->
+                    <svg class="qr-thumb-svg" viewBox="0 0 24 24"><path d="M3 3h8v8H3zm2 2v4h4V5zm0 14v4h4v-4zm14 0v4h4v-4zM13 3h8v8h-8zm2 2v4h4V5zm-2 9h4v2h-4zm4 4h4v2h-4zm-4 4h4v2h-4z" fill="#030310"/></svg>
+                    <div class="qr-item-info">
+                        <h4>Scan Code 01: Private Video</h4>
+                        <p>Simulate scan to unlock a private video message from Jayant.</p>
+                    </div>
+                </div>
+
+                <!-- QR Catalog Item 2 -->
+                <div class="qr-catalog-item" data-secret-key="secret2">
+                    <svg class="qr-thumb-svg" viewBox="0 0 24 24"><path d="M3 3h8v8H3zm2 2v4h4V5zm0 14v4h4v-4zm14 0v4h4v-4zM13 3h8v8h-8zm2 2v4h4V5zm-2 9h4v2h-4zm4 4h4v2h-4zm-4 4h4v2h-4z" fill="#030310"/></svg>
+                    <div class="qr-item-info">
+                        <h4>Scan Code 02: Hidden Gallery</h4>
+                        <p>Simulate scan to reveal hidden romantic portrait snapshots.</p>
+                    </div>
+                </div>
+
+                <!-- QR Catalog Item 3 -->
+                <div class="qr-catalog-item" data-secret-key="secret3">
+                    <svg class="qr-thumb-svg" viewBox="0 0 24 24"><path d="M3 3h8v8H3zm2 2v4h4V5zm0 14v4h4v-4zm14 0v4h4v-4zM13 3h8v8h-8zm2 2v4h4V5zm-2 9h4v2h-4zm4 4h4v2h-4zm-4 4h4v2h-4z" fill="#030310"/></svg>
+                    <div class="qr-item-info">
+                        <h4>Scan Code 03: Cosmic Message</h4>
+                        <p>Simulate scan to unlock a hidden emotional letter.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Universal Secret Modal -->
+    <div class="secret-modal" id="secret-unlocked-modal">
+        <div class="secret-modal-content glass-card">
+            <h3 class="secret-modal-title" id="secret-title">Secret Unlocked</h3>
+            <p class="secret-modal-body" id="secret-body">Secret text details go here...</p>
+            <div id="secret-media-content">
+                <!-- Video or gallery populated dynamically -->
+            </div>
+            <button class="surprise-action-btn" id="secret-modal-close" style="margin-top:1.5rem;">Close Dimension</button>
+        </div>
+    </div>
+
+    <!-- External CDNs -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <!-- Custom Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/pages.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tulika Universe | Music Room</title>
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- FontAwesome CDNs for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body data-page="music">
+
+    <!-- Page Content -->
+    <div class="page-container">
+        <div class="section-header">
+            <span class="section-tag">Acoustic Nebulae</span>
+            <h2 class="section-title">THE MUSIC ROOM</h2>
+            <p class="section-desc">A curated sanctuary of music. Listen to romantic melodies, relaxing lofi beats, or study tunes designed to sync with your mood.</p>
+        </div>
+
+        <div class="music-room-container">
+            <!-- Left Side: Large Interactive Canvas Visualizer -->
+            <div class="glass-card music-player-panel glowing-border-blue">
+                <span class="section-tag" style="font-size:1.1rem; margin-bottom:1.5rem;">Interactive Visualizer</span>
+                <div class="visualizer-container">
+                    <div class="visualizer-ring"></div>
+                    <img class="visualizer-avatar" src="images/pic8.jpeg" alt="Music Album Art">
+                    <canvas class="visualizer-canvas" id="large-visualizer" width="220" height="220"></canvas>
+                </div>
+                <p style="font-size: 0.9rem; color: var(--text-muted); line-height: 1.5; max-width: 320px; margin-top: 1rem;">
+                    The rings and glowing rays dance dynamically when background music is active. Expand the floating player below to control tracks.
+                </p>
+            </div>
+
+            <!-- Right Side: Playlist and Mood Selectors -->
+            <div class="glass-card music-playlist-panel glowing-border-purple">
+                <h3 class="playlist-title">MEMBER PLAYLISTS</h3>
+                
+                <!-- Mood Filter Tabs -->
+                <div class="gallery-filters" style="margin-bottom: 1.5rem; flex-wrap: wrap;">
+                    <button class="filter-btn active" data-mood="all">All</button>
+                    <button class="filter-btn" data-mood="romantic">Romantic</button>
+                    <button class="filter-btn" data-mood="chill">Chill</button>
+                    <button class="filter-btn" data-mood="study">Study</button>
+                    <button class="filter-btn" data-mood="relax">Relax</button>
+                </div>
+
+                <!-- Tracks list container (populated by pages.js) -->
+                <div class="playlist-tracks" id="playlist-tracks">
+                    <!-- Loaded dynamically -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- External CDNs -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <!-- Custom Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/pages.js"></script>
+</body>
+</html>
